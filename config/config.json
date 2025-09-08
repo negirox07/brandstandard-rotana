@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "rotana-brand-standard-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/rotanaBrandStandard/RotanaBrandStandardWebPart.js",
+          "manifest": "./src/webparts/rotanaBrandStandard/RotanaBrandStandardWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "RotanaBrandStandardWebPartStrings": "lib/webparts/rotanaBrandStandard/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,66 @@
+.header {
+  //background-image: url(bg1.png), url(bg2.png), linear-gradient(to right, #064c8c, #116bb7);
+  background-repeat: no-repeat, no-repeat, no-repeat;
+  background-position: left top, right bottom, center;
+  background-size: 36%, 25%, cover;
+  color: #fff;
+  padding: 20px 20px;
+  text-align: center;
+}
+
+.headerh1 {
+  margin: 0;
+  font-size: 36px;
+}
+
+.headerP {
+  margin: 20px 0 20px;
+  font-size: 24px;
+}
+
+.statsSection {
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  padding: 0px 20px;
+  text-align: center;
+  flex-wrap: wrap;
+}
+
+.stat {
+  font-size: 16px;
+}
+
+.statSpan {
+  display: block;
+  font-size: 36px;
+  font-weight: bold;
+  color: #FFD700;
+  margin-bottom: 5px;
+}
+
+.searchBox {
+  margin-top: 20px;
+}
+
+.searchBoxInput {
+  padding: 10px 15px;
+  border-radius: 30px;
+  border: none;
+  background: #3377aa;
+  color: #fff;
+  width: 586px;
+  height: 32px;
+}
+
+.searchBoxInput::placeholder {
+  color: #fff;
+  opacity: 1;
+  padding: 20px;
+  font-size: 16px;
+}
+.searchIcon{
+  color: #fff;
+  cursor: pointer;
+}

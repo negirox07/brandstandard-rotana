@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "rotana-brand-standard-client-side-solution",
+    "id": "2ce6e5ea-5dd5-4eb6-a931-45992b53239d",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.16.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "rotana-brand-standard description"
+      },
+      "longDescription": {
+        "default": "rotana-brand-standard description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "rotana-brand-standard Feature",
+        "description": "The feature that activates elements of the rotana-brand-standard solution.",
+        "id": "171a29a6-8f71-4740-be0e-38a322a03a01",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/rotana_brand_standard.sppkg"
+  }
+}
